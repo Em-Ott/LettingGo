@@ -14,8 +14,19 @@ public class CoalSpirit : MonoBehaviour
     private float _forgettingRange;
     [SerializeField]
     private float _moveSpeed = 3f;
+    [SerializeField] 
+    private float _groundCheckDistance = 1f;
+    [SerializeField]
+    private LayerMask _groundLayer;
+    [SerializeField]
+    private Collider2D _collider;
     private Transform _enemyInRange;
+    private Rigidbody2D _rb;
 
+    private void Awake()
+    {
+        _rb = GetComponent<Rigidbody2D>();
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -59,7 +70,6 @@ public class CoalSpirit : MonoBehaviour
             return;
         }
 
-        Debug.Log("On trigger enter " + other.gameObject.tag);
         if (other.gameObject.CompareTag("Player"))
         {
             other.gameObject.GetComponent<PlayerStatus>().DealDamage(5);
@@ -69,10 +79,47 @@ public class CoalSpirit : MonoBehaviour
     private void MoveTowardsPlayer()
     {
         if (!PlayerTies.Instance.TeleportationTieCausingAggro) { return; }
-        transform.position = Vector3.MoveTowards(
-            transform.position,
+        float oldPosY = _rb.position.y;
+        Vector2 newPosition = Vector2.MoveTowards(
+            _rb.position,
             _enemyInRange.position,
-            _moveSpeed * Time.deltaTime
+            _moveSpeed * Time.fixedDeltaTime
         );
+
+        newPosition.y = oldPosY;
+
+        float directionX = Mathf.Sign(newPosition.x - _rb.position.x);
+
+        // Offset toward the direction of movement
+        float horizontalOffset = _collider.bounds.extents.x * directionX;
+
+        // Start at the bottom and leading edge of the collider
+        Vector2 rayOrigin = newPosition + new Vector2(
+            horizontalOffset,
+            -_collider.bounds.extents.y
+        );
+
+        RaycastHit2D hit = Physics2D.Raycast(
+            rayOrigin,
+            Vector2.down,
+            _groundCheckDistance,
+            _groundLayer
+        );
+
+        Debug.DrawRay(
+            rayOrigin,
+            Vector2.down * _groundCheckDistance,
+            hit.collider != null ? Color.green : Color.red
+        );
+
+        // Did Not Hit Ground
+        if (hit.collider == null)
+        {
+            Debug.Log("Elevation change, floor not below");
+            return; 
+        }
+
+        _rb.MovePosition(newPosition);
     }
+
 }

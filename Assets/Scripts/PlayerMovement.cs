@@ -24,7 +24,7 @@ public class PlayerMovement : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log("On trigger enter for player with " + other.gameObject.tag);
+        //Debug.Log("On trigger enter for player with " + other.gameObject.tag);
         if (other.gameObject.CompareTag("Water"))
         {
             _inWater = true;

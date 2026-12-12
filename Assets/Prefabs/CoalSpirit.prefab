@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 4434464268345973992}
   - component: {fileID: 4873267120469523382}
   - component: {fileID: 8857365854185951438}
-  - component: {fileID: 6343736428368026909}
   m_Layer: 3
   m_Name: CoalSpiritSprite
   m_TagString: Untagged
@@ -139,33 +138,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!50 &6343736428368026909
-Rigidbody2D:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1805988210493119751}
-  m_BodyType: 0
-  m_Simulated: 1
-  m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_GravityScale: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_Interpolate: 0
-  m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 4
 --- !u!1 &7290263858651905903
 GameObject:
   m_ObjectHideFlags: 0
@@ -177,6 +149,7 @@ GameObject:
   - component: {fileID: 2154644286108945278}
   - component: {fileID: 9093702884943503865}
   - component: {fileID: 5575836889930496626}
+  - component: {fileID: 4610089157767385468}
   m_Layer: 0
   m_Name: CoalSpirit
   m_TagString: Untagged
@@ -215,6 +188,11 @@ MonoBehaviour:
   _detectionRange: 5
   _forgettingRange: 5.25
   _moveSpeed: 2
+  _groundCheckDistance: 0.05
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  _collider: {fileID: 5575836889930496626}
 --- !u!61 &5575836889930496626
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -261,3 +239,30 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!50 &4610089157767385468
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7290263858651905903}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 9.81
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 4
