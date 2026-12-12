@@ -13,20 +13,35 @@ public class InputHandler : MonoBehaviour
     [SerializeField]
     private PlayerInteract _playerInteract;
     private InputAction _movementAction;
+    private InputAction _jumpAction;
     private InputAction _playerClickAction;
     private InputAction _playerRestartAction;
     private InputAction _playerKindleAction;
     void Awake()
     {
         _movementAction = InputSystem.actions.FindAction("Move");
+        _jumpAction = InputSystem.actions.FindAction("Jump");
         _playerClickAction = InputSystem.actions.FindAction("Attack");
         _playerRestartAction = InputSystem.actions.FindAction("Restart");
         _playerKindleAction = InputSystem.actions.FindAction("Kindle");
         _movementAction.performed += HandleMovement;
         _playerClickAction.performed += HandleClick;
+        _jumpAction.performed += HandleJump;
         _movementAction.canceled += CancelMovement;
         _playerRestartAction.performed += HandleRestart;
         _playerKindleAction.performed += HandleKindleTie;
+    }
+
+    // Getting null refs. if I don't unsubscribe. Think this is an issue specifically with doing it in playmode.
+    // This also causes very strange issues with bird being able to jump in water if we don't unsubscribe.
+    private void OnDestroy()
+    {
+        _movementAction.performed -= HandleMovement;
+        _playerClickAction.performed -= HandleClick;
+        _jumpAction.performed -= HandleJump;
+        _movementAction.canceled -= CancelMovement;
+        _playerRestartAction.performed -= HandleRestart;
+        _playerKindleAction.performed -= HandleKindleTie;
     }
 
     private void HandleClick(InputAction.CallbackContext clickInformation)
@@ -43,6 +58,15 @@ public class InputHandler : MonoBehaviour
     private void HandleKindleTie(InputAction.CallbackContext restartInformation)
     {
         _playerInteract.HandleKindleTie();
+    }
+
+    private void HandleJump(InputAction.CallbackContext jumpInformation)
+    {
+        Debug.Log("Jump pressed");
+        if (jumpInformation.performed)
+        {
+            _playerMove.JumpUsed();
+        }
     }
 
     private void HandleMovement(InputAction.CallbackContext movementInformation)

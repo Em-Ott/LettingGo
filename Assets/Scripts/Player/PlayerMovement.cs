@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using UnityEngine;
+
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
@@ -9,11 +11,16 @@ public class PlayerMovement : MonoBehaviour
     private float _horizontalMoveSpeed = 0.1f;
     [SerializeField]
     private float _verticalMoveSpeed = 1f;
+    [SerializeField]
+    private float _timeBetweenJumps = 0.5f;
     private float _currentHorizontalMoveSpeed = 0.1f;
+    private float _currentVerticalVelocity = 0f;
     private Vector2 _moveInput;
     private Rigidbody2D _rb;
-    private bool _inWater;
+    private bool _inWater = false;
     private bool _moveAllowed = true;
+    private bool _jumpAvailable = true;
+
 
     // Grab components in Awake incase other scripts end up relying on us having assigned variables in Start
     void Awake()
@@ -22,15 +29,17 @@ public class PlayerMovement : MonoBehaviour
         _currentHorizontalMoveSpeed = _horizontalMoveSpeed;
     }
 
+
     void OnTriggerEnter2D(Collider2D other)
     {
-        //Debug.Log("On trigger enter for player with " + other.gameObject.tag);
         if (other.gameObject.CompareTag("Water"))
         {
             _inWater = true;
             _moveInput = new Vector2(_moveInput.x, 0);
+            _ = StartJumpCoolDown();
         }
     }
+
 
     void OnTriggerExit2D(Collider2D other)
     {
@@ -40,15 +49,23 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+
     public void AllowMove(bool allow)
     {
         _moveAllowed = allow;
+        if (!_moveAllowed)
+        {
+            _moveInput.x = 0f;
+            _rb.linearVelocity = new Vector2(0f, 0f);
+        }
     }
+
 
     public void ChangeLocation(Vector3 newLocation)
     {
         this.gameObject.transform.position = newLocation;
     }
+
 
     public void ChangeMoveSpeed(float newMoveSpeed)
     {
@@ -62,17 +79,34 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+
+    public void JumpUsed()
+    {
+        Debug.Log(_inWater + " " + this.gameObject);
+        if (!_moveAllowed || _inWater || !_jumpAvailable) { return; }
+        _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, 0f);
+        _rb.AddForce(Vector3.up * _verticalMoveSpeed, ForceMode2D.Impulse);
+        _ = StartJumpCoolDown();
+    }
+
+    private async Task StartJumpCoolDown()
+    {
+        _jumpAvailable = false;
+        await Awaitable.WaitForSecondsAsync(_timeBetweenJumps);
+        _jumpAvailable = true;
+    }
+
+
     public void UpdateMovement(float newXMove, float newYMove)
     {
         if (!_moveAllowed) { return; }
-        if (_inWater) { newYMove = 0; }
-
-        _moveInput = new Vector2(newXMove, newYMove).normalized;
-        _moveInput = new Vector2(_moveInput.x * _currentHorizontalMoveSpeed, _moveInput.y * _verticalMoveSpeed);
+        _moveInput = new Vector2(newXMove * _currentHorizontalMoveSpeed, _moveInput.y);
     }
+
 
     void FixedUpdate()
     {
-        _rb.linearVelocity = _moveInput;
+        _rb.linearVelocity = new Vector2(_moveInput.x, _rb.linearVelocity.y);
     }
 }
+
