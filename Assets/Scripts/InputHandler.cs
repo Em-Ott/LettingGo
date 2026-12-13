@@ -76,6 +76,7 @@ public class InputHandler : MonoBehaviour
             Vector2 movementVector = movementInformation.ReadValue<Vector2>();
             float xMovement = movementVector.x;
             float yMovement = movementVector.y;
+            Debug.Log($"Move Action performed {yMovement} and {xMovement} are y and x");
 
             _playerMove.UpdateMovement(xMovement, yMovement);
         }

@@ -18,6 +18,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 _moveInput;
     private Rigidbody2D _rb;
     private bool _inWater = false;
+    private bool _onLadder = false;
     private bool _moveAllowed = true;
     private bool _jumpAvailable = true;
 
@@ -38,6 +39,11 @@ public class PlayerMovement : MonoBehaviour
             _moveInput = new Vector2(_moveInput.x, 0);
             _ = StartJumpCoolDown();
         }
+        else if (other.gameObject.CompareTag("Ladder"))
+        {
+            Debug.Log("On ladder");
+            _onLadder = true;
+        }
     }
 
 
@@ -46,6 +52,11 @@ public class PlayerMovement : MonoBehaviour
         if (other.gameObject.CompareTag("Water"))
         {
             _inWater = false;
+        }
+        else if (other.gameObject.CompareTag("Ladder"))
+        {
+            Debug.Log("Off ladder");
+            _onLadder = false; 
         }
     }
 
@@ -100,12 +111,22 @@ public class PlayerMovement : MonoBehaviour
     public void UpdateMovement(float newXMove, float newYMove)
     {
         if (!_moveAllowed) { return; }
-        _moveInput = new Vector2(newXMove * _currentHorizontalMoveSpeed, _moveInput.y);
+        if (_onLadder)
+        {
+            _moveInput = new Vector2(newXMove, newYMove).normalized;
+            _moveInput = new Vector2(_moveInput.x * _currentHorizontalMoveSpeed, _moveInput.y * _verticalMoveSpeed);
+        }
+        else 
+        {
+            _moveInput = new Vector2(newXMove * _currentHorizontalMoveSpeed, _moveInput.y);
+        }
     }
 
 
     void FixedUpdate()
     {
+        // Ladder is next update
+        //float yVelocity = _onLadder ? _moveInput.y + _rb.linearVelocity.y : _rb.linearVelocity.y;
         _rb.linearVelocity = new Vector2(_moveInput.x, _rb.linearVelocity.y);
     }
 }

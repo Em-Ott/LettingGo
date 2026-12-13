@@ -7,6 +7,7 @@ TagManager:
   - Tie
   - Water
   - Wizard
+  - Ladder
   layers:
   - Default
   - TransparentFX
