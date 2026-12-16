@@ -80,17 +80,24 @@ public class PlayerMovement : MonoBehaviour
         this.gameObject.transform.position = newLocation;
     }
 
-
-    public void ChangeMoveSpeed(float newMoveSpeed)
+    public void UpdateAvailableStamina(int newStamina)
     {
-        if (newMoveSpeed <= _horizontalMoveSpeed)
-        {
-            _currentHorizontalMoveSpeed = _horizontalMoveSpeed;
-        }
-        else
-        {
-            _currentHorizontalMoveSpeed = newMoveSpeed;
-        }
+        _playerStatus.ChangeMaxStamina(newStamina);
+    }
+
+    public void RevertAvailableStamina()
+    {
+        _playerStatus.RevertMaxStamina();
+    }
+
+    public void ChangeMoveSpeed(float newMoveSpeedMultiplier)
+    {
+        _currentHorizontalMoveSpeed = _horizontalMoveSpeed * newMoveSpeedMultiplier;
+    }
+
+    public void RevertMoveSpeed()
+    {
+        _currentHorizontalMoveSpeed = _horizontalMoveSpeed;
     }
 
 

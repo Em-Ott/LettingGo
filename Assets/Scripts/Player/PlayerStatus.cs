@@ -9,6 +9,8 @@ public class PlayerStatus : MonoBehaviour
     private int _health = 100;
     [SerializeField]
     private float _staminaRefreshRate = 2f;
+    [SerializeField]
+    private int _originalStamina = 3;
     private int _stamina = 3;
     private int _maxStamina = 3;
     private float _currentTime = 0f;
@@ -29,14 +31,26 @@ public class PlayerStatus : MonoBehaviour
         {
             _stamina++;
             _currentTime = 0f;
-            _ui.ChangeStaminaValue(_stamina);
+            _ui.ChangeStaminaValue(_stamina, _originalStamina);
         }
+    }
+
+    public void ChangeMaxStamina(int newStamina)
+    {
+        _maxStamina = newStamina;
+    }
+
+    public void RevertMaxStamina()
+    {
+        _maxStamina = _originalStamina;
+        _stamina = Mathf.Min(_stamina, _maxStamina);
+        _ui.ChangeStaminaValue(_stamina, _originalStamina);
     }
 
     public void JumpUsed()
     {
         _stamina--;
-        _ui.ChangeStaminaValue(_stamina);
+        _ui.ChangeStaminaValue(_stamina, _originalStamina);
     }
 
     public void DealDamage(int damage)

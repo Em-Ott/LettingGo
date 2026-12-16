@@ -8,21 +8,27 @@ public class PlayerUI : MonoBehaviour
     private TextMeshProUGUI _healthText;
     [SerializeField]
     private Image _staminaFill;
+    [SerializeField]
+    private Image _secondaryStaminaFill;
 
     public void ChangeHealthValue(int newHealth)
     {
         _healthText.text = $"Health: {newHealth}";
     }
 
-    public void ChangeStaminaValue(int newStamina)
+    public void ChangeStaminaValue(int newStamina, int totalStamina)
     {
-        float newFillAmount = newStamina switch 
+        Debug.Log($"Changing stamina to {newStamina}");
+        float newFillAmount = (float) newStamina/(float)totalStamina;
+        if (newFillAmount > 1f)
         {
-            3 => 1f,
-            2 => .66f,
-            1 => .33f,
-            _ => 0f
-        };
-        _staminaFill.fillAmount = newFillAmount;
+            _staminaFill.fillAmount = 1f;
+            _secondaryStaminaFill.fillAmount = (float) (newStamina - totalStamina)/(float) totalStamina;
+        }
+        else 
+        {
+            _staminaFill.fillAmount = newFillAmount;
+            _secondaryStaminaFill.fillAmount = 0f;
+        }
     }
 }
