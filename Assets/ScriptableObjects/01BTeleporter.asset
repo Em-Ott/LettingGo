@@ -30,7 +30,6 @@ MonoBehaviour:
   - "Anyway you know the gist, once you leave here you\u2026 should probably pretend
     like you don\u2019t know me."
   - I'll see you around.
-  - Press 'C' when near a friend to form a tie.
   _characterName: Teleportation Fren
   _nextDialogue: {fileID: 0}
   _choices: {fileID: 0}

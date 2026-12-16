@@ -287,7 +287,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Press Space Multiple Times to Fly
+  m_text: 'Press Space Multiple Times to Fly
+
+    Flying Takes Stamina'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -314,7 +316,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 4.8
+  m_fontSize: 4.5
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -353,7 +355,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -1.8863518, y: 0, z: 0, w: 0}
+  m_margin: {x: -1.8863518, y: 0, z: -0.22566271, w: -0.17551517}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -527,6 +529,10 @@ PrefabInstance:
     - target: {fileID: 6809654289340487798, guid: a0f301735fdd80f4b9298d02a2454574, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8177630238521716758, guid: a0f301735fdd80f4b9298d02a2454574, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.62
       objectReference: {fileID: 0}
     - target: {fileID: 8177630238521716758, guid: a0f301735fdd80f4b9298d02a2454574, type: 3}
       propertyPath: m_LocalPosition.y
@@ -808,7 +814,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PopupText
   _textObject: {fileID: 213036176}
-  _text: Press Space Multiple Times to Fly
+  _text: Press Space Multiple Times to Fly Flying Takes Stamina
 --- !u!61 &535622774
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -948,7 +954,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PopupText
   _textObject: {fileID: 1878443309}
-  _text: Press E to Interact With Interesting Objects or People
+  _text: Press E to Interact With Interesting Objects or People Click or Press Enter
+    to Progress Through Dialogue
 --- !u!1 &621176664
 GameObject:
   m_ObjectHideFlags: 0
@@ -1274,7 +1281,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.97, y: -0.4396}
+  m_AnchoredPosition: {x: 0.97, y: -1.38}
   m_SizeDelta: {x: 16.7511, y: 2.4502}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &837143099
@@ -1325,10 +1332,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 10.5
-  m_fontSizeBase: 36
+  m_fontSize: 8
+  m_fontSizeBase: 8
   m_fontWeight: 400
-  m_enableAutoSizing: 1
+  m_enableAutoSizing: 0
   m_fontSizeMin: 1
   m_fontSizeMax: 72
   m_fontStyle: 0
@@ -1490,7 +1497,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 3.4315543, y: 0.14387465}
+  m_Offset: {x: 3.6726427, y: 0.14387465}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1500,7 +1507,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5.464385, y: 2.8722506}
+  m_Size: {x: 4.9822083, y: 2.8722506}
   m_EdgeRadius: 0
 --- !u!114 &940992815
 MonoBehaviour:
@@ -2016,7 +2023,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.82480145, y: -0.29370522}
+  m_Offset: {x: 0.82480145, y: -1.2341866}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -2026,7 +2033,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 17.523588, y: 13.694742}
+  m_Size: {x: 17.523588, y: 15.575706}
   m_EdgeRadius: 0
 --- !u!114 &1062992221
 MonoBehaviour:
@@ -2348,7 +2355,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.73, y: 0.97}
+  m_AnchoredPosition: {x: 0.73, y: -0.85}
   m_SizeDelta: {x: 12.6397, y: 5.2694}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1466797786
@@ -2401,10 +2408,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 12.55
-  m_fontSizeBase: 36
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
-  m_enableAutoSizing: 1
+  m_enableAutoSizing: 0
   m_fontSizeMin: 1
   m_fontSizeMax: 72
   m_fontStyle: 0
@@ -2992,7 +2999,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -1.65, y: 3.94}
-  m_SizeDelta: {x: 5.3607, y: 0.8449}
+  m_SizeDelta: {x: 6, y: 2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1878443309
 MonoBehaviour:
@@ -3014,7 +3021,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Press E to Interact With Interesting Objects or People
+  m_text: 'Press E to Interact With Interesting Objects or People
+
+    Click or Press
+    Enter to Progress Through Dialogue'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -3041,7 +3051,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 3.7
+  m_fontSize: 3.2
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -3080,7 +3090,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -1.8863518, y: 0, z: 0, w: 0}
+  m_margin: {x: -1.8863518, y: 0, z: 0, w: -0.26533794}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0

@@ -433,6 +433,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStatus
   _ui: {fileID: 0}
   _health: 100
+  _staminaRefreshRate: 1
 --- !u!114 &6929013186637969596
 MonoBehaviour:
   m_ObjectHideFlags: 0

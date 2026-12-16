@@ -5,6 +5,7 @@ using UnityEngine;
 
 
 [RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(PlayerStatus))]
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField]
@@ -13,6 +14,7 @@ public class PlayerMovement : MonoBehaviour
     private float _verticalMoveSpeed = 1f;
     [SerializeField]
     private float _timeBetweenJumps = 0.5f;
+    private PlayerStatus _playerStatus;
     private float _currentHorizontalMoveSpeed = 0.1f;
     private float _currentVerticalVelocity = 0f;
     private Vector2 _moveInput;
@@ -28,6 +30,7 @@ public class PlayerMovement : MonoBehaviour
     {
         _rb = GetComponent<Rigidbody2D>();
         _currentHorizontalMoveSpeed = _horizontalMoveSpeed;
+        _playerStatus = this.gameObject.GetComponent<PlayerStatus>();
     }
 
 
@@ -94,7 +97,7 @@ public class PlayerMovement : MonoBehaviour
     public void JumpUsed()
     {
         Debug.Log(_inWater + " " + this.gameObject);
-        if (!_moveAllowed || _inWater || !_jumpAvailable) { return; }
+        if (!_moveAllowed || _inWater || !_jumpAvailable || _playerStatus.OutOfStamina) { return; }
         _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, 0f);
         _rb.AddForce(Vector3.up * _verticalMoveSpeed, ForceMode2D.Impulse);
         _ = StartJumpCoolDown();
@@ -103,6 +106,7 @@ public class PlayerMovement : MonoBehaviour
     private async Task StartJumpCoolDown()
     {
         _jumpAvailable = false;
+        _playerStatus.JumpUsed();
         await Awaitable.WaitForSecondsAsync(_timeBetweenJumps);
         _jumpAvailable = true;
     }
