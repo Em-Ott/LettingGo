@@ -1634,6 +1634,68 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &651352787
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 16.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (13)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &651352788 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 651352787}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &667662666
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1648,7 +1710,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.79
+      value: 1.59
       objectReference: {fileID: 0}
     - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1695,6 +1757,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
   m_PrefabInstance: {fileID: 667662666}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &709081944
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.53
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (5)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &709081945 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 709081944}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &737872862
 GameObject:
@@ -1833,6 +1957,68 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 737872862}
   m_CullTransparentMesh: 1
+--- !u!1001 &791626310
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.07
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (4)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &791626311 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 791626310}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &811374889
 GameObject:
   m_ObjectHideFlags: 0
@@ -2488,6 +2674,130 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1001 &1031071792
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 11.29
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (7)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &1031071793 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 1031071792}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1041178927
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 14.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (11)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &1041178928 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 1041178927}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1054494637
 GameObject:
   m_ObjectHideFlags: 0
@@ -3337,6 +3647,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 1060320508637657540, guid: 52504d8d516ea804cb77d17f5ee2aef9, type: 3}
   m_PrefabInstance: {fileID: 1314308954}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1369034447
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (10)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &1369034448 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 1369034447}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1447587602
 GameObject:
@@ -4628,6 +5000,68 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1060320508637657540, guid: 52504d8d516ea804cb77d17f5ee2aef9, type: 3}
   m_PrefabInstance: {fileID: 1563271858}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1588471354
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.17
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (12)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &1588471355 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 1588471354}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1638824498
 GameObject:
   m_ObjectHideFlags: 0
@@ -4797,9 +5231,83 @@ Transform:
   m_Children:
   - {fileID: 25361634}
   - {fileID: 1735659864}
+  - {fileID: 2086376184}
   - {fileID: 667662667}
+  - {fileID: 791626311}
+  - {fileID: 709081945}
+  - {fileID: 1805745203}
+  - {fileID: 1031071793}
+  - {fileID: 2123724547}
+  - {fileID: 2088740433}
+  - {fileID: 1369034448}
+  - {fileID: 1041178928}
+  - {fileID: 1588471355}
+  - {fileID: 651352788}
+  - {fileID: 1692703171}
   m_Father: {fileID: 610695591}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1692703170
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 16.93
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (14)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &1692703171 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 1692703170}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1735659863
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4814,7 +5322,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 7.13
+      value: 6.93
       objectReference: {fileID: 0}
     - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4942,6 +5450,68 @@ Transform:
   - {fileID: 1939758780}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1805745202
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.99
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (6)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &1805745203 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 1805745202}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1824516759
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5622,6 +6192,192 @@ RectTransform:
   m_AnchoredPosition: {x: -394.09998, y: -325.81647}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1001 &2086376183
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.93
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (3)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &2086376184 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 2086376183}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2088740432
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (9)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &2088740433 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 2088740432}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2123724546
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1650789080}
+    m_Modifications:
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.51
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.59
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7290263858651905903, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+      propertyPath: m_Name
+      value: CoalSpirit (8)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+--- !u!4 &2123724547 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
+  m_PrefabInstance: {fileID: 2123724546}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2147300119
 GameObject:
   m_ObjectHideFlags: 0
@@ -5853,7 +6609,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.69
+      value: 1.49
       objectReference: {fileID: 0}
     - target: {fileID: 2154644286108945278, guid: a4b6c5f502ccaee4cad4ddebb6327387, type: 3}
       propertyPath: m_LocalPosition.z
