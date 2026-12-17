@@ -482,6 +482,14 @@ PrefabInstance:
       propertyPath: m_fontColor32.rgba
       value: 4294967295
       objectReference: {fileID: 0}
+    - target: {fileID: 4428669195266674428, guid: a0f301735fdd80f4b9298d02a2454574, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4428669195266674428, guid: a0f301735fdd80f4b9298d02a2454574, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5660082137739566842, guid: a0f301735fdd80f4b9298d02a2454574, type: 3}
       propertyPath: m_SortingLayer
       value: 1
